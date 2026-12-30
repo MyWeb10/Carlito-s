@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carlito's | Hurghada</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=El+Messiri:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'El Messiri',Tahoma,sans-serif;background:#f7f1e6;color:#0f3d45;line-height:1.8;padding-bottom:80px}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:10px 5%;background:#0f3d45;color:#f7f1e6}
+nav a{margin:0 8px;font-weight:700}
+button,.btn{font:700 1rem 'El Messiri',sans-serif;cursor:pointer;display:inline-block;border-radius:40px;padding:9px 24px;margin:5px;border:2px solid #ff7a59;background:#ff7a59;color:#fff}
+.line{background:none;color:inherit}
+header{position:relative;overflow:hidden;text-align:center;color:#fff;padding:80px 20px 130px;background:linear-gradient(#ff9a6b,#ffc58a 40%,#1c8c99)}
+h1{font:400 clamp(3.5rem,16vw,8rem) Pacifico,cursive;text-shadow:0 5px 0 #0f3d4555;animation:in 1s both}
+header p{font-size:1.4rem;margin-bottom:20px;animation:in 1s .3s both}
+@keyframes in{from{opacity:0;transform:translateY(30px)}}
+.wave{position:absolute;bottom:0;left:0;width:200%;height:50px;background:radial-gradient(ellipse at 50% 100%,#f7f1e6 65%,transparent 67%) 0 0/120px 70px repeat-x;animation:sea 5s linear infinite}
+@keyframes sea{to{transform:translateX(-240px)}}
+section{max-width:900px;margin:auto;padding:45px 18px 0;text-align:center}
+h2{font-size:2.3rem;color:#1c8c99;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.card{background:#fff;border-radius:28px 8px;padding:22px 14px;box-shadow:0 8px 22px #0f3d4518;transition:transform .25s}
+.card:hover{transform:translateY(-6px) rotate(-1deg)}
+.card b{display:block;font-size:2.6rem}
+.card small{display:block;color:#ff7a59;font-weight:700}
+iframe{width:100%;height:280px;border:0;border-radius:28px 8px;margin:12px 0}
+#menu,body.m .home{display:none}
+body.m #menu{display:block;min-height:80vh}
+.bar{position:fixed;bottom:0;inset-inline:0;z-index:6;display:flex;justify-content:center;background:#0f3d45;color:#fff;padding:5px}
+#cup{position:fixed;inset:0;z-index:9;display:grid;place-content:center;justify-items:center;background:#0f3d45;color:#f7f1e6;font:2rem Pacifico,cursive}
+#cup div{position:relative;width:130px;height:120px;border:7px solid #f7f1e6;border-radius:0 0 60px 60px;margin-bottom:20px}
+#cup div::before{content:"";position:absolute;inset:100% 0 0;background:#9a5a2e;border-radius:0 0 52px 52px;animation:fill 1.5s forwards}
+#cup div::after{content:"";position:absolute;width:34px;height:45px;border:7px solid #f7f1e6;border-radius:0 30px 30px 0;border-left:0;left:100%;top:15px}
+@keyframes fill{to{inset:12% 0 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}#cup{display:none}}
+</style>
+</head>
+<body>
+<nav><div><a href="#" data-en="Home">الرئيسية</a><a href="#menu" data-en="Menu">المنيو</a></div><button class="line" id="lang">English</button></nav>
+
+<div class="home">
+<header>
+  <h1>Carlito's</h1>
+  <p data-en="Coffee and food on Sheraton Road, Hurghada">قهوة وأكل على طريق شيراتون بالغردقة</p>
+  <a class="btn" href="#menu" data-en="See the menu">شوف المنيو</a>
+  <a class="btn line map" target="_blank" rel="noopener" data-en="Directions">الاتجاهات</a>
+  <div class="wave"></div>
+</header>
+<section>
+  <h2 data-en="Why Carlito's">ليه كارليتوز</h2>
+  <div class="grid">
+    <div class="card"><b>☕</b><span data-en="illy coffee">قهوة illy</span></div>
+    <div class="card"><b>🥭</b><span data-en="Fresh juices">عصاير فريش</span></div>
+    <div class="card"><b>🌊</b><span data-en="Red Sea view">إطلالة على البحر الأحمر</span></div>
+    <div class="card"><b>🕔</b><span data-en="Open until 5 AM">فاتحين لحد 5 الفجر</span></div>
+  </div>
+</section>
+<section>
+  <h2 data-en="Guests say">قالوا عنّا</h2>
+  <div class="grid">
+    <div class="card" dir="ltr">“Coffee was great and just as good as in Australia.”<small>Peter McCrindle, Google Maps</small></div>
+    <div class="card" dir="rtl">«الأكل مظبوط و فريش و الخدمة ممتازة»<small>Sabrina، خرائط جوجل</small></div>
+  </div>
+  <p data-en="Rated 4.5 on Google (480 reviews)">تقييمنا 4.5 على جوجل (480 تقييم)</p>
+</section>
+<section>
+  <h2 data-en="Find us">مكاننا</h2>
+  <iframe title="Carlito's map" loading="lazy" src="https://maps.google.com/maps?q=6R3X%2BWCP%20Hurghada&output=embed"></iframe>
+  <a class="btn map" target="_blank" rel="noopener" data-en="Open the map">افتح الخريطة</a>
+  <a class="btn line" href="https://facebook.com/carlitos.HRG" target="_blank" rel="noopener">Facebook</a>
+</section>
+</div>
+
+<section id="menu">
+  <h2 data-en="Menu">المنيو</h2>
+  <div class="grid">
+    <div class="card"><b>☕</b><span data-en="Coffee of the day">قهوة اليوم</span><small data-en="Price coming soon">السعر قريبًا</small></div>
+    <div class="card"><b>⚡</b><span data-en="Double espresso">دبل إسبريسو</span><small data-en="Price coming soon">السعر قريبًا</small></div>
+    <div class="card"><b>🍵</b><span data-en="Matcha latte">ماتشا لاتيه</span><small data-en="Price coming soon">السعر قريبًا</small></div>
+    <div class="card"><b>🥭</b><span data-en="Fresh mango juice">عصير مانجا فريش</span><small data-en="Price coming soon">السعر قريبًا</small></div>
+    <div class="card"><b>🥪</b><span data-en="Cheese sandwich">ساندوتش جبنة</span><small data-en="Price coming soon">السعر قريبًا</small></div>
+    <div class="card"><b>🍝</b><span data-en="Pasta">باستا</span><small data-en="Price coming soon">السعر قريبًا</small></div>
+    <div class="card"><b>🍗</b><span data-en="Grilled chicken breast">صدور فراخ مشوية</span><small data-en="Price coming soon">السعر قريبًا</small></div>
+    <div class="card"><b>🍟</b><span data-en="French fries">بطاطس مقلية</span><small data-en="Price coming soon">السعر قريبًا</small></div>
+  </div>
+</section>
+
+<div class="bar"><a class="btn" href="tel:0653453704" data-en="📞 Call us">📞 اتصل بنا</a><a class="btn line map" target="_blank" rel="noopener" data-en="📍 Directions">📍 الاتجاهات</a></div>
+
+<script>
+document.querySelectorAll(".map").forEach(a => a.href = "https://www.google.com/maps/search/?api=1&query=6R3X%2BWCP%20Hurghada");
+const items = document.querySelectorAll("[data-en]");
+items.forEach(e => e.dataset.ar = e.textContent);
+document.getElementById("lang").onclick = function () {
+  const en = document.documentElement.lang === "ar";
+  document.documentElement.lang = en ? "en" : "ar";
+  document.documentElement.dir = en ? "ltr" : "rtl";
+  items.forEach(e => e.textContent = en ? e.dataset.en : e.dataset.ar);
+  this.textContent = en ? "عربي" : "English";
+};
+function route() {
+  const menu = location.hash === "#menu";
+  document.body.classList.toggle("m", menu);
+  document.getElementById("cup")?.remove();
+  scrollTo(0, 0);
+  if (!menu) return;
+  const c = document.createElement("div");
+  c.id = "cup"; c.innerHTML = "<div></div>Carlito's";
+  c.onclick = () => c.remove();
+  document.body.append(c);
+  setTimeout(() => c.remove(), 1900);
+}
+addEventListener("hashchange", route);
+route();
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const io = new IntersectionObserver(l => l.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.animate([{opacity:0, transform:"translateY(40px)"}, {opacity:1, transform:"none"}], {duration:700, easing:"ease-out"});
+    io.unobserve(e.target);
+  }), {threshold:.1});
+  document.querySelectorAll(".card,h2").forEach(x => io.observe(x));
+}
+</script>
+</body>
+</html>
